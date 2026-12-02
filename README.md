@@ -1,29 +1,45 @@
 # Miguel Pereira Nogueira — Portfólio
 
-Portfólio pessoal de **Miguel Pereira Nogueira**, estudante de Técnico em Informática.
+## 👋 Sobre mim
 
-O site reúne quatro projetos desenvolvidos durante o curso e apresenta, em cada card, uma miniatura, o título, uma breve descrição e o link direto para o respectivo repositório.
+Sou **Miguel Pereira Nogueira**, estudante de Técnico em Informática. Este portfólio reúne as atividades e projetos desenvolvidos durante minha formação no SENAI.
 
-## 🌐 Portfólio publicado
+## 📂 Entregas
 
-**Acesse o site:** https://m-pereira2010.github.io/portfolio/
+| # | Projeto | Repositório |
+|---|---|---|
+| 01 | 🎨 Capa do Álbum | https://github.com/M-Pereira2010/capa-do-album |
+| 02 | 🪟 Janela de Johari | https://github.com/M-Pereira2010/Janela-de-Johari |
+| 03 | 🌳 Árvore Genealógica | https://github.com/M-Pereira2010/Arvore-genealogica |
+| 04 | 🎮 Mundo SENAI 2026 | https://github.com/M-Pereira2010/mundo-senai |
 
-## 📂 Projetos
+## 🌐 Como ver
 
-| Projeto | Repositório |
-|---|---|
-| 🎨 Capa do Álbum | https://github.com/M-Pereira2010/capa-do-album |
-| 🪟 Janela de Johari | https://github.com/M-Pereira2010/Janela-de-Johari |
-| 🌳 Árvore Genealógica | https://github.com/M-Pereira2010/Arvore-genealogica |
-| 🎮 Mundo SENAI | https://github.com/M-Pereira2010/mundo-senai |
+O portfólio está publicado no GitHub Pages e pode ser acessado diretamente pelo navegador:
+
+https://m-pereira2010.github.io/portfolio/
 
 ## 🛠️ Tecnologias
+
+O portfólio foi desenvolvido com:
 
 - HTML
 - CSS
 - JavaScript
 
-## 👤 Autor
+## 📌 Recursos
+
+- Visual personalizado do portfólio
+- Cards para apresentação dos projetos
+- Miniaturas ilustrativas
+- Descrições curtas de cada entrega
+- Links diretos para os respectivos repositórios
+
+## 📁 Estrutura
+
+O README apresenta somente as informações necessárias sobre o portfólio e suas entregas. A referência ao arquivo `index.html` foi retirada desta documentação, conforme solicitado.
+
+## 👤 Contato
 
 **Miguel Pereira Nogueira**
 
