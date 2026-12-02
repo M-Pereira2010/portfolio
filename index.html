@@ -13,22 +13,15 @@
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--fundo);color:var(--texto);font-family:var(--corpo);line-height:1.6;overflow-x:hidden}
 a{color:var(--destaque)}h1,h2,h3{font-family:var(--titulo);line-height:1.15}
 .fundo{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:radial-gradient(circle at 20% 20%,#16294f 0,transparent 30%),radial-gradient(circle at 85% 70%,#1f3868 0,transparent 25%),var(--fundo)}
-.estrela{position:absolute;width:2px;height:2px;background:var(--texto);opacity:.55;animation:pisc 2.5s ease-in-out infinite alternate}
-@keyframes pisc{to{opacity:.12}}
-nav{position:fixed;top:18px;right:22px;z-index:10;display:flex;gap:10px}
-nav a{padding:9px 14px;border:1px solid var(--secundaria);border-radius:999px;text-decoration:none;background:#060B18dd;font-weight:700;font-size:.85rem}
-section,header,footer{max-width:1050px;margin:auto;padding:90px 24px}
-.hero{min-height:88vh;display:flex;align-items:center;justify-content:center;text-align:center}
+.estrela{position:absolute;width:2px;height:2px;background:var(--texto);opacity:.55;animation:pisc 2.5s ease-in-out infinite alternate}@keyframes pisc{to{opacity:.12}}
+nav{position:fixed;top:18px;right:22px;z-index:10;display:flex;gap:10px}nav a{padding:9px 14px;border:1px solid var(--secundaria);border-radius:999px;text-decoration:none;background:#060B18dd;font-weight:700;font-size:.85rem}
+section,header,footer{max-width:1050px;margin:auto;padding:90px 24px}.hero{min-height:88vh;display:flex;align-items:center;justify-content:center;text-align:center}
 .avatar{width:145px;height:145px;border-radius:50%;display:grid;place-items:center;margin:0 auto 28px;border:2px solid var(--destaque);background:var(--primaria);font:700 3rem var(--titulo);box-shadow:0 0 45px #f5c51822}
-h1{font-size:clamp(2.5rem,7vw,5rem)}.frase{color:var(--destaque);font-size:1.2rem;margin-top:14px}.intro{max-width:650px;margin:20px auto 0;opacity:.82}
-.botao{display:inline-block;margin-top:28px;padding:12px 24px;border-radius:999px;background:var(--destaque);color:var(--fundo);text-decoration:none;font-weight:800}
-h2{font-size:2.2rem;margin-bottom:12px}.sub{opacity:.7;margin-bottom:30px}
-.sobre{max-width:760px}.sobre p{font-size:1.05rem;margin-bottom:15px}
-.projetos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.card{background:#16294fee;border:1px solid var(--secundaria);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,border-color .25s,box-shadow .25s}
-.card:hover{transform:translateY(-6px);border-color:var(--destaque);box-shadow:0 18px 45px #0006}
-.miniatura{height:190px;background:var(--primaria);display:grid;place-items:center;overflow:hidden}
-.miniatura img{width:100%;height:100%;object-fit:cover}
+h1{font-size:clamp(2.5rem,7vw,5rem)}.frase{color:var(--destaque);font-size:1.2rem;margin-top:14px}.intro{max-width:650px;margin:20px auto 0;opacity:.82}.botao{display:inline-block;margin-top:28px;padding:12px 24px;border-radius:999px;background:var(--destaque);color:var(--fundo);text-decoration:none;font-weight:800}
+h2{font-size:2.2rem;margin-bottom:12px}.sub{opacity:.7;margin-bottom:30px}.sobre{max-width:760px}.sobre p,.manifesto p{font-size:1.05rem;margin-bottom:18px}
+.manifesto{max-width:900px}.manifesto-destaque{border-left:4px solid var(--destaque);padding-left:24px}
+.projetos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.card{background:#16294fee;border:1px solid var(--secundaria);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,border-color .25s,box-shadow .25s}.card:hover{transform:translateY(-6px);border-color:var(--destaque);box-shadow:0 18px 45px #0006}
+.miniatura{height:190px;background:var(--primaria);display:grid;place-items:center;overflow:hidden}.miniatura img{width:100%;height:100%;object-fit:cover}
 .conteudo{padding:24px;display:flex;flex-direction:column;flex:1}.tag{color:var(--destaque);font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em}.card h3{font-size:1.55rem;margin:7px 0 10px}.card p{opacity:.8;flex:1}.link{display:inline-block;margin-top:20px;text-decoration:none;font-weight:800}
 footer{text-align:center;border-top:1px solid var(--secundaria)}footer p{opacity:.7;margin-top:8px}.links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}.links a{padding:10px 16px;border:1px solid var(--secundaria);border-radius:999px;text-decoration:none}
 @media(max-width:700px){nav{left:12px;right:12px;justify-content:center;flex-wrap:wrap}.hero{min-height:80vh}.projetos{grid-template-columns:1fr}section,header,footer{padding:75px 18px}.miniatura{height:170px}}
@@ -36,7 +29,7 @@ footer{text-align:center;border-top:1px solid var(--secundaria)}footer p{opacity
 </head>
 <body>
 <div class="fundo" id="fundo"></div>
-<nav><a href="#sobre">Sobre mim</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></nav>
+<nav><a href="#sobre">Sobre mim</a><a href="#manifesto">Manifesto</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></nav>
 
 <header class="hero">
 <div>
@@ -54,48 +47,31 @@ footer{text-align:center;border-top:1px solid var(--secundaria)}footer p{opacity
 <p>Este portfólio reúne quatro projetos desenvolvidos durante o curso e facilita o acesso direto aos respectivos repositórios no GitHub.</p>
 </section>
 
+<section id="manifesto" class="manifesto">
+<h2>Manifesto</h2>
+<div class="manifesto-destaque">
+<p>Não me contento em apenas apertar botões e usar ferramentas prontas. Em uma época em que quase tudo é consumido de forma rápida e automatizada, escolhi o caminho de entender o que acontece por baixo do capô. Aprender lógica de algoritmos, compreender estruturas de dados e programar não é apenas sobre cumprir a grade do meu curso técnico em Varginha. É sobre construir uma mentalidade analítica capaz de decompor problemas complexos e criar sistemas do zero com rigor técnico.</p>
+<p>Meu objetivo agora é claro: mergulhar de cabeça na <strong>Engenharia de Software e no desenvolvimento de Inteligência Artificial</strong>. Não quero ser apenas alguém que usa IA no dia a dia, mas sim quem projeta, treina e estrutura os sistemas inteligentes por trás dela. Isso exige disciplina diária, constância e a decisão consciente de trocar a facilidade dos atalhos pelo domínio real da arquitetura de código, da matemática aplicada e do raciocínio lógico bem encadeado. O erro na compilação ou no treinamento de um modelo nunca é motivo para desistir, mas sim um indicador exato de onde a lógica precisa ser refinada.</p>
+<p>As entregas e projetos reunidos neste espaço não são meros cumprimentos de tarefas escolares; são registros da minha evolução como desenvolvedor. Eles documentam a transição do aprendizado passivo para a construção de soluções práticas e autorais. Meu compromisso é manter a curiosidade investigativa viva, a escrita de código limpo e a ética profissional inegociável em cada software, algoritmo ou modelo inteligente que eu desenvolver.</p>
+</div>
+</section>
+
 <section id="projetos">
 <h2>Meus projetos</h2>
 <p class="sub">Quatro projetos, quatro experiências diferentes.</p>
 <div class="projetos">
-
-<article class="card">
-<div class="miniatura"><img alt="Miniatura do projeto Capa do Álbum" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%2316294F'/%3E%3Ccircle cx='400' cy='225' r='130' fill='none' stroke='%23F5C518' stroke-width='8'/%3E%3Ccircle cx='400' cy='225' r='35' fill='%23F5C518'/%3E%3Ctext x='400' y='390' text-anchor='middle' fill='%23F2F0E8' font-family='Arial' font-size='34' font-weight='bold'%3ECAPA DO ÁLBUM%3C/text%3E%3C/svg%3E"></div>
-<div class="conteudo"><span class="tag">Projeto 01</span><h3>Capa do Álbum</h3><p>Criação de uma identidade visual com composição gráfica e elementos relacionados à tecnologia e programação.</p><a class="link" href="https://github.com/M-Pereira2010/capa-do-album" target="_blank" rel="noopener">Ver repositório →</a></div>
-</article>
-
-<article class="card">
-<div class="miniatura"><img alt="Miniatura do projeto Janela de Johari" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23060B18'/%3E%3Crect x='150' y='75' width='230' height='140' rx='18' fill='%231F3868'/%3E%3Crect x='420' y='75' width='230' height='140' rx='18' fill='%2316294F'/%3E%3Crect x='150' y='235' width='230' height='140' rx='18' fill='%2316294F'/%3E%3Crect x='420' y='235' width='230' height='140' rx='18' fill='%231F3868'/%3E%3Ctext x='400' y='215' text-anchor='middle' fill='%23F5C518' font-family='Arial' font-size='32' font-weight='bold'%3EJANELA DE JOHARI%3C/text%3E%3C/svg%3E"></div>
-<div class="conteudo"><span class="tag">Projeto 02</span><h3>Janela de Johari</h3><p>Atividade de autoconhecimento organizada nas quatro áreas: Aberto, Ponto Cego, Oculto e Desconhecido.</p><a class="link" href="https://github.com/M-Pereira2010/Janela-de-Johari" target="_blank" rel="noopener">Ver repositório →</a></div>
-</article>
-
-<article class="card">
-<div class="miniatura"><img alt="Miniatura do projeto Árvore Genealógica" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%2316294F'/%3E%3Cpath d='M400 350V130M400 190L250 110M400 190L550 110M250 110L180 70M250 110L320 70M550 110L480 70M550 110L620 70' stroke='%23F5C518' stroke-width='10' fill='none'/%3E%3Ccircle cx='400' cy='350' r='30' fill='%23F5C518'/%3E%3Ccircle cx='250' cy='110' r='25' fill='%23F2F0E8'/%3E%3Ccircle cx='550' cy='110' r='25' fill='%23F2F0E8'/%3E%3Ctext x='400' y='415' text-anchor='middle' fill='%23F2F0E8' font-family='Arial' font-size='32' font-weight='bold'%3EÁRVORE GENEALÓGICA%3C/text%3E%3C/svg%3E"></div>
-<div class="conteudo"><span class="tag">Projeto 03</span><h3>Árvore Genealógica</h3><p>Representação digital da estrutura familiar, reunindo familiares e suas respectivas profissões.</p><a class="link" href="https://github.com/M-Pereira2010/Arvore-genealogica" target="_blank" rel="noopener">Ver repositório →</a></div>
-</article>
-
-<article class="card">
-<div class="miniatura"><img alt="Miniatura do projeto Mundo SENAI" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23060B18'/%3E%3Crect x='120' y='95' width='560' height='260' rx='28' fill='%2316294F' stroke='%23F5C518' stroke-width='7'/%3E%3Crect x='180' y='145' width='180' height='130' fill='%231F3868'/%3E%3Ccircle cx='450' cy='210' r='55' fill='%23F5C518'/%3E%3Ctext x='400' y='325' text-anchor='middle' fill='%23F2F0E8' font-family='Arial' font-size='34' font-weight='bold'%3EMUNDO SENAI%3C/text%3E%3C/svg%3E"></div>
-<div class="conteudo"><span class="tag">Projeto 04</span><h3>Mundo SENAI</h3><p>Projeto sobre Máquinas Virtuais com Batocera, apresentado no Mundo SENAI 2026 com site e demonstração prática.</p><a class="link" href="https://github.com/M-Pereira2010/mundo-senai" target="_blank" rel="noopener">Ver repositório →</a></div>
-</article>
-
+<article class="card"><div class="miniatura"><img alt="Miniatura do projeto Capa do Álbum" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%2316294F'/%3E%3Ccircle cx='400' cy='225' r='130' fill='none' stroke='%23F5C518' stroke-width='8'/%3E%3Ccircle cx='400' cy='225' r='35' fill='%23F5C518'/%3E%3Ctext x='400' y='390' text-anchor='middle' fill='%23F2F0E8' font-family='Arial' font-size='34' font-weight='bold'%3ECAPA DO ÁLBUM%3C/text%3E%3C/svg%3E"></div><div class="conteudo"><span class="tag">Projeto 01</span><h3>Capa do Álbum</h3><p>Criação de uma identidade visual com composição gráfica e elementos relacionados à tecnologia e programação.</p><a class="link" href="https://github.com/M-Pereira2010/capa-do-album" target="_blank" rel="noopener">Ver repositório →</a></div></article>
+<article class="card"><div class="miniatura"><img alt="Miniatura do projeto Janela de Johari" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23060B18'/%3E%3Crect x='150' y='75' width='230' height='140' rx='18' fill='%231F3868'/%3E%3Crect x='420' y='75' width='230' height='140' rx='18' fill='%2316294F'/%3E%3Crect x='150' y='235' width='230' height='140' rx='18' fill='%2316294F'/%3E%3Crect x='420' y='235' width='230' height='140' rx='18' fill='%231F3868'/%3E%3Ctext x='400' y='215' text-anchor='middle' fill='%23F5C518' font-family='Arial' font-size='32' font-weight='bold'%3EJANELA DE JOHARI%3C/text%3E%3C/svg%3E"></div><div class="conteudo"><span class="tag">Projeto 02</span><h3>Janela de Johari</h3><p>Atividade de autoconhecimento organizada nas quatro áreas: Aberto, Ponto Cego, Oculto e Desconhecido.</p><a class="link" href="https://github.com/M-Pereira2010/Janela-de-Johari" target="_blank" rel="noopener">Ver repositório →</a></div></article>
+<article class="card"><div class="miniatura"><img alt="Miniatura do projeto Árvore Genealógica" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%2316294F'/%3E%3Cpath d='M400 350V130M400 190L250 110M400 190L550 110M250 110L180 70M250 110L320 70M550 110L480 70M550 110L620 70' stroke='%23F5C518' stroke-width='10' fill='none'/%3E%3Ccircle cx='400' cy='350' r='30' fill='%23F5C518'/%3E%3Ccircle cx='250' cy='110' r='25' fill='%23F2F0E8'/%3E%3Ccircle cx='550' cy='110' r='25' fill='%23F2F0E8'/%3E%3Ctext x='400' y='415' text-anchor='middle' fill='%23F2F0E8' font-family='Arial' font-size='32' font-weight='bold'%3EÁRVORE GENEALÓGICA%3C/text%3E%3C/svg%3E"></div><div class="conteudo"><span class="tag">Projeto 03</span><h3>Árvore Genealógica</h3><p>Representação digital da estrutura familiar, reunindo familiares e suas respectivas profissões.</p><a class="link" href="https://github.com/M-Pereira2010/Arvore-genealogica" target="_blank" rel="noopener">Ver repositório →</a></div></article>
+<article class="card"><div class="miniatura"><img alt="Miniatura do projeto Mundo SENAI" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23060B18'/%3E%3Crect x='120' y='95' width='560' height='260' rx='28' fill='%2316294F' stroke='%23F5C518' stroke-width='7'/%3E%3Crect x='180' y='145' width='180' height='130' fill='%231F3868'/%3E%3Ccircle cx='450' cy='210' r='55' fill='%23F5C518'/%3E%3Ctext x='400' y='325' text-anchor='middle' fill='%23F2F0E8' font-family='Arial' font-size='34' font-weight='bold'%3EMUNDO SENAI%3C/text%3E%3C/svg%3E"></div><div class="conteudo"><span class="tag">Projeto 04</span><h3>Mundo SENAI</h3><p>Projeto sobre Máquinas Virtuais com Batocera, apresentado no Mundo SENAI 2026 com site e demonstração prática.</p><a class="link" href="https://github.com/M-Pereira2010/mundo-senai" target="_blank" rel="noopener">Ver repositório →</a></div></article>
 </div>
 </section>
 
 <footer id="contato">
-<h2>Contato</h2>
-<p>Quer conhecer mais dos meus projetos?</p>
-<div class="links">
-<a href="https://github.com/M-Pereira2010" target="_blank" rel="noopener">GitHub</a>
-<a href="https://www.instagram.com/miguel_09pn/" target="_blank" rel="noopener">Instagram</a>
-<a href="mailto:miguelpereiranogueira@gmail.com">E-mail</a>
-</div>
+<h2>Contato</h2><p>Quer conhecer mais dos meus projetos?</p>
+<div class="links"><a href="https://github.com/M-Pereira2010" target="_blank" rel="noopener">GitHub</a><a href="https://www.instagram.com/miguel_09pn/" target="_blank" rel="noopener">Instagram</a><a href="mailto:miguelpereiranogueira@gmail.com">E-mail</a></div>
 <p style="margin-top:30px;font-size:.8rem">Miguel Pereira Nogueira · Portfólio pessoal</p>
 </footer>
-
-<script>
-const fundo=document.getElementById('fundo');
-for(let i=0;i<90;i++){const s=document.createElement('span');s.className='estrela';s.style.top=Math.random()*100+'%';s.style.left=Math.random()*100+'%';s.style.animationDelay=Math.random()*2.5+'s';fundo.appendChild(s);}
-</script>
+<script>const fundo=document.getElementById('fundo');for(let i=0;i<90;i++){const s=document.createElement('span');s.className='estrela';s.style.top=Math.random()*100+'%';s.style.left=Math.random()*100+'%';s.style.animationDelay=Math.random()*2.5+'s';fundo.appendChild(s);}</script>
 </body>
 </html>
