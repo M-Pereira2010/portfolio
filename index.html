@@ -16,7 +16,7 @@ a{color:var(--destaque)}h1,h2,h3{font-family:var(--titulo);line-height:1.15}
 .estrela{position:absolute;width:2px;height:2px;background:var(--texto);opacity:.55;animation:pisc 2.5s ease-in-out infinite alternate}@keyframes pisc{to{opacity:.12}}
 nav{position:fixed;top:18px;right:22px;z-index:10;display:flex;gap:10px}nav a{padding:9px 14px;border:1px solid var(--secundaria);border-radius:999px;text-decoration:none;background:#060B18dd;font-weight:700;font-size:.85rem}
 section,header,footer{max-width:1050px;margin:auto;padding:90px 24px}.hero{min-height:88vh;display:flex;align-items:center;justify-content:center;text-align:center}
-.avatar{width:145px;height:145px;border-radius:50%;display:grid;place-items:center;margin:0 auto 28px;border:2px solid var(--destaque);background:var(--primaria);font:700 3rem var(--titulo);box-shadow:0 0 45px #f5c51822}
+.avatar{width:145px;height:145px;border-radius:50%;display:grid;place-items:center;margin:0 auto 28px;border:2px solid var(--destaque);background:var(--primaria);font:700 3rem var(--titulo);box-shadow:0 0 45px #f5c51822;overflow:hidden}.avatar img{width:100%;height:100%;object-fit:cover;display:block}
 h1{font-size:clamp(2.5rem,7vw,5rem)}.frase{color:var(--destaque);font-size:1.2rem;margin-top:14px}.intro{max-width:650px;margin:20px auto 0;opacity:.82}.botao{display:inline-block;margin-top:28px;padding:12px 24px;border-radius:999px;background:var(--destaque);color:var(--fundo);text-decoration:none;font-weight:800}
 h2{font-size:2.2rem;margin-bottom:12px}.sub{opacity:.7;margin-bottom:30px}.sobre{max-width:760px}.sobre p,.manifesto p{font-size:1.05rem;margin-bottom:18px}
 .manifesto{max-width:900px}.manifesto-destaque{border-left:4px solid var(--destaque);padding-left:24px}
@@ -33,7 +33,7 @@ footer{text-align:center;border-top:1px solid var(--secundaria)}footer p{opacity
 
 <header class="hero">
 <div>
-<div class="avatar">MP</div>
+<div class="avatar"><img src="eu.webp" alt="Foto de Miguel Pereira Nogueira"></div>
 <h1>Miguel Pereira Nogueira</h1>
 <p class="frase">"Nunca desista antes de tentar."</p>
 <p class="intro">Estudante de Técnico em Informática, apaixonado por tecnologia, aprendizado e projetos criativos. Este é o meu espaço para apresentar trabalhos desenvolvidos ao longo do curso.</p>
